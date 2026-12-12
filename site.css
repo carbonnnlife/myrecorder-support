@@ -1,0 +1,11 @@
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+body { margin: 0; }
+main { max-width: 44rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+header { margin-bottom: 2.5rem; }
+nav { display: flex; flex-wrap: wrap; gap: .4rem 1rem; }
+h1, h2, h3 { line-height: 1.3; }
+p, li, nav { line-height: 1.65; }
+li + li { margin-top: .35rem; }
+a { overflow-wrap: anywhere; text-underline-offset: .15em; }
+hr { margin: 2.5rem 0; }
+article { scroll-margin-top: 1rem; }
