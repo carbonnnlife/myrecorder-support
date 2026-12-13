@@ -1,20 +1,17 @@
-:root { color-scheme: light dark; font-family: system-ui, sans-serif; }
-body { margin: 0; }
-main { max-width: 44rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
-header { margin-bottom: 2.5rem; }
-nav { display: flex; flex-wrap: wrap; gap: .4rem 1rem; }
-h1, h2, h3 { line-height: 1.3; }
-p, li, nav { line-height: 1.65; }
-li + li { margin-top: .35rem; }
-a { overflow-wrap: anywhere; text-underline-offset: .15em; }
-hr { margin: 2.5rem 0; }
-article { scroll-margin-top: 1rem; }
-
-.guide nav strong { margin-inline-end: auto; }
-.guide h1 { margin: 2.5rem 0 1rem; font-size: clamp(1.7rem, 5vw, 2.5rem); text-wrap: balance; }
-.guide .store { display: inline-block; padding: .8rem 1.1rem; border-radius: .8rem; background: #00665e; color: white; text-decoration: none; }
-.guide .store:hover { text-decoration: underline; }
-.guide section, .guide footer { padding-block: .6rem; border-top: 1px solid #8886; }
-.guide h3 { margin-bottom: .4rem; }
-.guide p { margin-top: .4rem; line-height: 1.8; }
-.guide footer { font-size: .95rem; }
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; --ink: #10374a; --link: #00665e; --paper: #fffaf2; --mint: #def3ec; }
+@media (prefers-color-scheme:dark) { :root { --ink:#f9f4e9; --link:#8ae5d5; --paper:#102b33; --mint:#163b42; } }
+body { background: var(--paper); color:var(--ink); margin:0; }
+main { max-width:44rem; padding:1.25rem 1.2rem 4rem; margin:auto; }
+nav { display:flex; flex-wrap:wrap; gap:.5rem 1rem; margin:1rem 0; }
+header { background:var(--mint); padding:clamp(1.25rem,5vw,2.25rem); border-radius:1.7rem; margin:2rem 0; }
+img { border-radius:22%; }
+h1 { font-size:clamp(1.85rem,5vw,2.65rem); line-height:1.18; margin:1rem 0; overflow-wrap:anywhere; }
+h2 { margin-top:2.5rem; }
+h3 { line-height:1.4; margin-bottom:.45rem; }
+section, article, footer { border-top:1px solid #82999966; padding:.6rem 0; scroll-margin-top:1rem; }
+article { margin-top:1.8rem; }
+p, footer { line-height:1.75; margin-top:.5rem; }
+.note, footer { font-size:.93rem; }
+a { color:var(--link); text-underline-offset:.23rem; line-height:1.7; overflow-wrap:anywhere; }
+.store { display:inline-block; background:#075c59; color:white; padding:.7rem 1rem; border-radius:.8rem; text-decoration:none; font-weight:600; }
+.store:hover {text-decoration:underline}

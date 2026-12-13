@@ -1,7 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://carbonnnlife.github.io/myrecorder-support/</loc></url>
-  <url><loc>https://carbonnnlife.github.io/myrecorder-support/en.html</loc></url>
-  <url><loc>https://carbonnnlife.github.io/myrecorder-support/support.html</loc></url>
-  <url><loc>https://carbonnnlife.github.io/myrecorder-support/privacy.html</loc></url>
+<url><loc>https://carbonnnlife.github.io/myrecorder-support/</loc></url>
+<url><loc>https://carbonnnlife.github.io/myrecorder-support/en.html</loc></url>
+<url><loc>https://carbonnnlife.github.io/myrecorder-support/zh-Hant.html</loc></url>
+<url><loc>https://carbonnnlife.github.io/myrecorder-support/ja.html</loc></url>
+<url><loc>https://carbonnnlife.github.io/myrecorder-support/ko.html</loc></url>
+<url><loc>https://carbonnnlife.github.io/myrecorder-support/es.html</loc></url>
+<url><loc>https://carbonnnlife.github.io/myrecorder-support/pt-BR.html</loc></url>
+<url><loc>https://carbonnnlife.github.io/myrecorder-support/de.html</loc></url>
+<url><loc>https://carbonnnlife.github.io/myrecorder-support/fr.html</loc></url>
+<url><loc>https://carbonnnlife.github.io/myrecorder-support/privacy.html</loc></url>
+<url><loc>https://carbonnnlife.github.io/myrecorder-support/support.html</loc></url>
 </urlset>
